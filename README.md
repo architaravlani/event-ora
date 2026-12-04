@@ -1,5 +1,9 @@
 🎟️ Eventora — Event Management & Booking Platform
 
+## 🌐 Live Demo
+
+[Visit Eventora](https://event-ora-zeta.vercel.app/)
+
 **Discover. Experience. Celebrate.**
 
 Eventora is a full-stack event management and ticket-booking platform designed to make discovering, managing, and booking events seamless. It provides users with an intuitive interface to explore events, view event details, and manage their bookings, while administrators can efficiently create, update, and manage events and bookings.
