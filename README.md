@@ -8,6 +8,16 @@
 
 Eventora is a full-stack event management and ticket-booking platform designed to make discovering, managing, and booking events seamless. It provides users with an intuitive interface to explore events, view event details, and manage their bookings, while administrators can efficiently create, update, and manage events and bookings.
 
+## 📸 Application Preview
+
+### 🏠 Homepage
+![Eventora Homepage](screenshots/homepage.png)
+
+### 🎟️ Events Listing
+![Event Listing](screenshots/events.png)
+
+### ⚙️ Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
 ## ✨ Features
 
 ### 👤 User Features
